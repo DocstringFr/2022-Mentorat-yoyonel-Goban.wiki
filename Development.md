@@ -1,6 +1,6 @@
-# Classe Object 🐍Python🐍
+# 🐍Classe Object
 
-# Modèle de données `Goban`
+# 📊Modèle de données
 
-# Tests unitaires : Pytest
+# 🧪Tests unitaires
 
