@@ -1,5 +1,6 @@
-+ OpenClassRoom project documentation
-    - [[📊Modèle de données|oc-Data-Model]]
-+ Technical documentation
-    - [[🐍Classe Objet|dev-Class-Object]]
-    - [[🧪Tests Unitaires|dev-Unit-Tests]]
+- OpenClassRoom project documentation
+  - [[📊Modèle de données|[OpenClassRoom]-Data-Model]]
+- Technical documentation
+  - [[🐍Classe Objet|[Dev]-Class-Object]]
+  - [[🐍Type Hints|[Dev]-Type-Hints]]
+  - [[🧪Tests Unitaires|[Dev]-Unit-Tests]]
